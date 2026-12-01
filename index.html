@@ -2,248 +2,208 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>김민수 | Security Portfolio</title>
-<meta name="description" content="시스템부터 클라우드, 서비스, 데이터까지 직접 만들고 검증하며 배우는 보안 엔지니어 지망생 김민수의 포트폴리오">
-<meta property="og:title" content="김민수 | Security Portfolio">
-<meta property="og:description" content="클라우드, 인프라 보안, 블루팀, DevSecOps. 커널부터 클라우드, 개인정보, 악성코드 탐지까지.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>김민수 | Portfolio</title>
+<meta name="description" content="중앙대학교 산업보안학과, 소프트웨어학과 김민수의 보안 포트폴리오">
+<meta property="og:title" content="김민수 | Portfolio">
+<meta property="og:description" content="클라우드, 인프라 보안, 블루팀, DevSecOps에 관심 있는 보안 엔지니어 지망생">
 <meta property="og:image" content="https://minsu00326.github.io/assets/profile.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Archivo:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
-/* VOICE work: a résumé a security team lead scans in two minutes
-   IDEA Swiss timetable: years hang in a wide left column, strict left edge, thick top rules
-   COLOUR white ground, black ink, signal red for what matters, one grey; night #0e0e0e
-   TYPE Archivo wide 800 for numerals and names + Noto Sans KR for Korean text
-   LAYOUT laptop: name and facts left, picture right, then labelled bands; phone: stacked */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#111111,#f2f2f2);--mute:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#111111,#f2f2f2);--hair:light-dark(#e3e3e3,#2a2a2a);--soft:light-dark(#f4f4f4,#181818);--red:light-dark(#e4002b,#ff3b5c)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR","Archivo",system-ui,sans-serif;overflow-x:clip}
-a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
-a:hover{color:var(--red)}
-.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1240px;margin:0 auto}
-.num{font-family:"Archivo",sans-serif;font-stretch:112%;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.hero{display:block}
-h1{font:800 clamp(40px,6vw,64px)/1.05 "Noto Sans KR",sans-serif;letter-spacing:-.03em;margin:0}
-.role{font-size:clamp(18px,2vw,22px);font-weight:500;margin:14px 0 0;max-width:30em}
-.role b{color:var(--red);font-weight:700}
-.lede{color:var(--mute);margin:12px 0 0;max-width:34em}
-.contact{display:flex;flex-wrap:wrap;gap:6px 20px;margin:22px 0 0;padding:0;list-style:none;font-size:15px}
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:3px solid var(--line);margin-top:28px}
-.facts div{padding:12px 12px 0 0}
-.facts .num{font-size:clamp(26px,3.2vw,38px);line-height:1;display:block}
-.facts span{font-size:13px;color:var(--mute)}
-.sec{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(16px,3vw,40px);border-top:3px solid var(--line);padding-top:18px}
-.sec+.sec{margin-top:clamp(36px,4vw,56px)}
-.two>.sec{margin-top:0!important}
-.sec h2{font:800 22px/1.2 "Noto Sans KR",sans-serif;margin:0;letter-spacing:-.02em}
-.sec h2 small{display:block;font:500 13px/1.4 "Archivo",sans-serif;color:var(--mute);letter-spacing:0;margin-top:4px}
-.rows{display:grid}
-.row{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:16px;padding:12px 0;border-bottom:1px solid var(--hair);align-items:baseline}
-.row:first-child{padding-top:0}
-.row .when{font-size:15px;white-space:nowrap}
-.row .what b{font-weight:700}
-.row .what p{margin:2px 0 0;color:var(--mute);font-size:15px}
-.row .who{font-size:14px;color:var(--mute);text-align:right;white-space:nowrap}
-.tag{display:inline-block;font-size:12.5px;font-weight:600;border:1px solid var(--line);padding:1px 8px;margin:0 6px 0 0;white-space:nowrap}
-.tag.red{border-color:var(--red);color:var(--red)}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-left:1px solid var(--hair)}
-.card{border-right:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px}
-.card:nth-child(-n+3){border-top:1px solid var(--hair)}
-.card .meta{font-size:13px;color:var(--mute);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.card h3{font-size:19px;line-height:1.35;margin:0;letter-spacing:-.01em}
-.card p{margin:0;font-size:15px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
-.chips span{font:500 12.5px/1 "Archivo",sans-serif;background:var(--soft);padding:5px 8px}
-.links{font-size:14px;display:flex;gap:14px;flex-wrap:wrap}
-details{font-size:14.5px;border-top:1px solid var(--hair);padding-top:8px}
-summary{cursor:pointer;font-weight:600;font-size:14px}
-details ul{margin:8px 0 0;padding-left:18px}
-details li+li{margin-top:6px}
-.subj{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;margin-top:6px}
-.subj h4{font-size:14px;margin:0 0 6px;color:var(--red)}
-.subj ul{margin:0;padding:0;list-style:none;font-size:15px}
-.subj li{padding:3px 0;border-bottom:1px solid var(--hair)}
-.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}
-.skills h4{font-size:14px;margin:0 0 6px}
-.skills p{margin:0;font-size:15px;color:var(--mute)}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,56px)}
-.note{font-size:13px;color:var(--mute);margin:10px 0 0}
-footer{color:var(--mute);font-size:13px}
-@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card:nth-child(3){border-top:0}.subj,.skills{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}}
-@media(max-width:760px){.sec{grid-template-columns:1fr}.two{grid-template-columns:1fr;gap:28px}}
-@media(max-width:600px){.cards{grid-template-columns:1fr}.card:nth-child(2){border-top:0}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:1fr;gap:2px}.row .who{text-align:left}.subj,.skills{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}
-.who-am{display:flex;gap:20px;align-items:center}
-.who-am img{width:96px;height:96px;object-fit:cover;border:3px solid var(--line);flex:none}
-@media(max-width:600px){.who-am img{width:72px;height:72px}}
+:root{--bg:#fff;--ink:#191919;--sub:#5f5f5f;--faint:#9b9b9b;--rule:#ececec;--link:#191919}
+@media(prefers-color-scheme:dark){:root{--bg:#121212;--ink:#e9e9e9;--sub:#a3a3a3;--faint:#6f6f6f;--rule:#262626;--link:#e9e9e9}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;letter-spacing:-.005em;word-break:keep-all;overflow-wrap:break-word}
+main{max-width:760px;margin:0 auto;padding:88px 24px 120px}
+a{color:var(--link);text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--ink)}
+header{display:flex;justify-content:space-between;gap:32px;align-items:flex-start}
+h1{font-size:30px;font-weight:700;letter-spacing:-.02em;margin:0;line-height:1.3}
+.en{color:var(--faint);font-weight:400;font-size:16px;margin-left:8px}
+.tagline{margin:10px 0 0;color:var(--sub)}
+.contact{margin:16px 0 0;font-size:15px;color:var(--sub)}
+.contact a,.contact span{margin-right:16px;white-space:nowrap}
+.photo{width:104px;height:104px;border-radius:50%;object-fit:cover;flex:none;filter:grayscale(15%)}
+.about{margin:40px 0 0;color:var(--ink)}
+.about p{margin:0 0 12px}
+section{margin-top:72px}
+h2{font-size:14px;font-weight:600;color:var(--faint);letter-spacing:.02em;margin:0 0 24px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.item{display:grid;grid-template-columns:132px 1fr;gap:24px;margin-bottom:36px}
+.item:last-child{margin-bottom:0}
+.date{color:var(--faint);font-size:14.5px;font-variant-numeric:tabular-nums;padding-top:2px;white-space:nowrap}
+h3{font-size:17px;font-weight:600;margin:0;line-height:1.5}
+.org{color:var(--sub);font-size:15px;margin:2px 0 0}
+.item p{margin:8px 0 0;color:var(--ink)}
+.item ul{margin:8px 0 0;padding-left:18px}
+.item li{margin:4px 0}
+.item li::marker{color:var(--faint)}
+.stack{color:var(--faint);font-size:14px;margin-top:10px}
+.more{font-size:14.5px;margin-top:8px}
+.more a{margin-right:14px}
+.simple .item{margin-bottom:16px}
+.simple h3{font-weight:500;font-size:16px}
+.skills{display:grid;grid-template-columns:132px 1fr;gap:10px 24px}
+.skills dt{color:var(--faint);font-size:14.5px}
+.skills dd{margin:0}
+footer{margin-top:96px;color:var(--faint);font-size:14px}
+@media(max-width:640px){main{padding:56px 20px 88px}header{flex-direction:column-reverse;gap:20px}.photo{width:84px;height:84px}.item,.skills{grid-template-columns:1fr;gap:2px}.item{margin-bottom:30px}.date{padding:0}.skills dd{margin-bottom:10px}section{margin-top:56px}}
 </style>
 </head>
 <body>
-<header class="band">
-<div class="wrap hero">
-<div>
-<div class="who-am"><img src="assets/profile.jpg" alt="김민수 사진"><h1>김민수<br><span style="font-size:.42em;font-weight:500;letter-spacing:0;color:var(--mute)">Minsu Kim</span></h1></div>
-<p class="role">시스템부터 클라우드, 서비스, 데이터까지 <b>직접 만들고 검증하며</b> 배우는 보안 엔지니어 지망생</p>
-<p class="lede">Linux 커널과 컨테이너 격리, AWS 보안 아키텍처, 개인정보 흐름 연구, AI 기반 악성코드 탐지, 보안 도구 개발과 기업 PoC까지 여러 층의 보안을 직접 다뤄 왔습니다. 관심 분야는 클라우드, 인프라 보안, 블루팀, DevSecOps입니다.</p>
-<ul class="contact">
-<li>alstnuu2@naver.com</li>
-<li><a href="https://github.com/BoB-15th-SADE/sade-api">GitHub (SADE)</a></li>
-<li><a href="https://velog.io/@alstnalstn2/posts">Blog (velog)</a></li>
-<li><a href="https://meantrbl.cloud/">meantrbl.cloud</a></li>
-</ul>
-<div class="facts">
-<div><span class="num">4.34</span><span>평점 / 4.5</span></div>
-<div><span class="num">2</span><span>논문, 제1저자</span></div>
-<div><span class="num">3</span><span>수상, 최우수상 포함</span></div>
-<div><span class="num">6</span><span>프로젝트</span></div>
-</div>
-</div>
+<main>
 
+<header>
+<div>
+<h1>김민수<span class="en">Minsu Kim</span></h1>
+<p class="tagline">보안 엔지니어 지망생. 클라우드, 인프라 보안, 블루팀, DevSecOps에 관심이 있습니다.</p>
+<p class="contact"><span>alstnuu2@naver.com</span><a href="https://github.com/Minsu00326">GitHub</a><a href="https://velog.io/@alstnalstn2/posts">Blog</a></p>
 </div>
-</div>
+<img class="photo" src="assets/profile.jpg" alt="김민수">
 </header>
 
-<main class="band" style="padding-top:0">
-<div class="wrap">
-
-<section class="sec" id="projects">
-<h2>프로젝트<small>Projects</small></h2>
-<div class="cards">
-
-<article class="card">
-<div class="meta"><span><span class="tag red">BoB 15기</span>PM, 팀 5명</span><span class="num">2026.09 -</span></div>
-<h3>SADE: 회사가 모르는 API를 찾는 도구</h3>
-<p>코드, OpenAPI 명세, 접근 로그를 맞대어 관리 대장에 없는 API를 찾고, API에서 서비스와 DB까지 이어지는 흐름을 보여 줍니다. 공개 Spring Boot 저장소 45개에서 코드에 선언된 API 99.2% 식별(팀 측정, 큰 저장소 11개는 86.6%), 기업 PoC 진행.</p>
-<details><summary>어려웠던 점과 해결</summary><ul>
-<li><b>"코드를 밖으로 줄 수 없다"</b>: 고객사 PC 안에서만 동작하게 바꾸고 오픈소스로 공개. 로그는 값 없이 형태만 저장</li>
-<li><b>"로그를 어떻게 넘기나"</b>: 파일(CSV), syslog, Kafka로 받도록 확장</li>
-<li><b>큰 저장소에서 분석이 멈춤</b>: 파일을 하나씩 받아 오는 구조가 원인. 공개 이슈로 정리하고 개선 중</li>
-<li><b>"결과를 무엇으로 믿나"</b>: 추정과 확인을 구분해 근거를 보이는 방향을 개선 과제로 다룸</li>
-</ul></details>
-<div class="links"><a href="https://github.com/BoB-15th-SADE/sade-api">GitHub (MIT)</a></div>
-<div class="chips"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>ClickHouse</span><span>Vector</span><span>React</span><span>Docker</span></div>
-</article>
-
-<article class="card">
-<div class="meta"><span><span class="tag">CSLab</span>학부연구생</span><span class="num">2026.01 - 06</span></div>
-<h3>운영체제, 커널 분석과 STEP 파서</h3>
-<p>Linux 커널 메모리 관리(버디 시스템, 슬랩, per-CPU)를 코드로 분석하고, 도커 없이 네임스페이스와 cgroup으로 컨테이너를 만들며 격리 원리를 실습했습니다. OpenCascade로 STEP 파일을 파싱해 형상 정보를 추출하는 도구도 개발했습니다.</p>
-<div class="chips"><span>Linux Kernel</span><span>Namespace</span><span>cgroup</span><span>OpenCascade</span><span>Python</span></div>
-</article>
-
-<article class="card">
-<div class="meta"><span><span class="tag">Baby Beavers 1기</span>팀 뭉살흩죽</span><span class="num">2026</span></div>
-<h3>기업 규모별 AWS 보안 아키텍처</h3>
-<p>AWS 침해사고 사례를 바탕으로 기업 규모별 보안 아키텍처를 설계하고 Terraform으로 모듈화했습니다. 멀티리전 구성(Organizations, Control Tower, IAM Identity Center, Security Lake, Splunk).</p>
-<div class="links"><a href="reports/baby-beavers-report.pdf">최종 발표 자료 (PDF)</a><a href="https://www.boannews.com/news/articleView.html?idxno=143802">보안뉴스 기사</a><a href="https://unitelivedispersedie.github.io/secure-cloud-architecture-docs/">문서 사이트</a></div>
-<div class="chips"><span>AWS</span><span>Terraform</span><span>Security Lake</span><span>Splunk</span></div>
-</article>
-
-<article class="card">
-<div class="meta"><span><span class="tag red">최우수상</span>팀 밥아저씨</span><span class="num">2026.08</span></div>
-<h3>CluesUp: SNS 게시글 재식별 위험 탐지</h3>
-<p>SNS 게시글 속 단서가 모여 개인이 다시 식별될 위험을 탐지하는 시스템. 2026 네이버 프라이버시 챌린지 최우수상.</p>
-<div class="links"><a href="https://www.navercorp.com/media/pressReleasesDetail?seq=10034597">네이버 보도자료</a></div>
-<div class="chips"><span>KLUE-BERT</span><span>KcELECTRA</span><span>NLP</span></div>
-</article>
-
-<article class="card">
-<div class="meta"><span><span class="tag">KISIA 교육</span>악성코드반</span><span class="num">2025</span></div>
-<h3>PE 구조 기반 악성코드 탐지 모델</h3>
-<p>PE 헤더, Import 테이블, 섹션 정보 등 특징 39개를 골라 다중 모델 앙상블로 탐지, ROC-AUC 0.99. 한국정보보호산업협회장상 우수상.</p>
-<div class="links"><a href="https://github.com/AISecurityForMalware-FitBool/Multi-Model-Integration">GitHub</a><a href="reports/fit-bool-report.pdf">팀 보고서 (PDF)</a></div>
-<div class="chips"><span>Python</span><span>Machine Learning</span><span>Ensemble</span></div>
-</article>
-
-<article class="card">
-<div class="meta"><span><span class="tag">연구</span>제1저자</span><span class="num">2026</span></div>
-<h3>개인정보 흐름을 실제 통신으로 확인하는 연구</h3>
-<p>흐름표가 따라가지 못하는 마이크로서비스의 개인정보 흐름을, 분산 추적과 HTTP 본문 분석으로 관측해 흐름표와 비교하는 구조를 제안했습니다. 논문 2편은 아래 논문 항목에 있습니다.</p>
-<div class="chips"><span>Kubernetes</span><span>Envoy</span><span>OpenTelemetry</span><span>ISMS-P</span></div>
-</article>
-
+<div class="about">
+<p>중앙대학교에서 산업보안과 소프트웨어를 함께 공부하고 있고, 지금은 BoB 15기 AI 기업보안 트랙에서 팀 프로젝트 PM을 맡고 있습니다.</p>
+<p>Linux 커널과 컨테이너 격리부터 AWS 보안 아키텍처, 마이크로서비스의 개인정보 흐름, 머신러닝 기반 악성코드 탐지까지 여러 층의 보안을 직접 만들어 보며 배워 왔습니다. 만든 것을 실제 환경에 가져가 확인하는 과정을 가장 중요하게 생각합니다.</p>
 </div>
-</section>
 
-<section class="sec" id="papers">
-<h2>논문<small>Publications</small></h2>
-<div class="rows">
-<div class="row"><span class="when num">2026</span><div class="what"><b>마이크로서비스 환경에서 제3자 개인정보 제공 정책의 런타임 검증 아키텍처 제안</b><p>CISC-W 2026, 포스터 발표. 제3자 제공 정책을 정규화하고 Envoy 출구 게이트웨이에서 실제 외부 API 본문과 비교</p></div><span class="who">제1저자</span></div>
-<div class="row"><span class="when num">2026</span><div class="what"><b>Kubernetes 환경의 개인정보 처리 흐름 가시화를 위한 OpenTelemetry 기반 프레임워크</b><p>한국정보처리학회 ACK 2026 학부생 논문. 관측한 흐름을 ISMS-P 흐름표와 비교해 누락, 상이, 미관측 흐름을 찾음</p></div><span class="who">제1저자</span></div>
-</div>
-<p class="note" style="grid-column:2;margin-top:6px">공저: 민수림, 오준영, 오한결, 이가영. 원문은 요청 시 제공합니다.</p>
-</section>
+<section>
+<h2>프로젝트</h2>
 
-<section class="sec" id="edu">
-<h2>학업<small>Education</small></h2>
+<div class="item">
+<div class="date">2026.09 - 현재</div>
 <div>
-<div class="rows">
-<div class="row"><span class="when num">재학</span><div class="what"><b>중앙대학교 산업보안학과, 소프트웨어학과 복수전공</b><p>5학기 수료, 휴학 중</p></div><span class="who num">4.34 / 4.5</span></div>
+<h3>SADE</h3>
+<p class="org">BoB 15기 팀 프로젝트, PM (5명)</p>
+<p>소스코드, OpenAPI 명세, 접근 로그를 비교해 관리 대장에 없는 API를 찾고, API에서 서비스와 DB까지 이어지는 흐름을 보여 주는 도구입니다.</p>
+<ul>
+<li>세 자료의 결과를 합치는 매핑과 흐름 화면 설계, 기업 보안 담당자 미팅과 PoC 운영</li>
+<li>"코드를 밖으로 줄 수 없다"는 현장 피드백을 반영해 고객사 PC 안에서만 동작하는 구조로 바꾸고 오픈소스(MIT)로 공개</li>
+<li>공개 Spring Boot 저장소 45개에서 코드에 선언된 API 99.2% 식별 (팀 측정, 큰 저장소 11개는 86.6%)</li>
+</ul>
+<p class="stack">Python, FastAPI, PostgreSQL, ClickHouse, Vector, React, Docker</p>
+<p class="more"><a href="https://github.com/BoB-15th-SADE/sade-api">GitHub</a></p>
 </div>
-<div class="subj">
-<div><h4>보안</h4><ul><li>사이버보안</li><li>사이버 침해 사고 대응</li><li>운영체제 보안</li><li>산업보안조사와 포렌식</li></ul></div>
-<div><h4>개인정보, 데이터</h4><ul><li>개인정보 활용과 보호</li><li>보안 데이터 분석</li></ul></div>
-<div><h4>산업보안</h4><ul><li>산업보안관리</li><li>산업보안법</li></ul></div>
-<div><h4>컴퓨터</h4><ul><li>운영체제</li><li>컴퓨터구조</li><li>자료구조</li><li>객체지향프로그래밍</li><li>인공지능</li></ul></div>
+</div>
+
+<div class="item">
+<div class="date">2026.01 - 06</div>
+<div>
+<h3>운영체제, Linux 커널 연구</h3>
+<p class="org">중앙대학교 Computer System Lab 학부연구생</p>
+<ul>
+<li>프로세스, 동기화, 메모리, 보조저장장치를 교과서 형태로 정리하고 세미나 자료로 공유</li>
+<li>Linux 커널 메모리 관리(페이지와 구역, 버디 시스템, 슬랩 할당자, per-CPU) 코드 분석</li>
+<li>도커 없이 chroot, pivot_root, 네임스페이스, 오버레이 파일시스템, cgroup으로 컨테이너를 만들며 격리 원리 실습</li>
+<li>CNC 연계 프로젝트에서 OpenCascade로 STEP 파일을 파싱해 면과 엣지 단위 형상 정보를 추출하는 도구 개발</li>
+</ul>
+<p class="stack">Linux Kernel, Python, OpenCascade</p>
+</div>
+</div>
+
+<div class="item">
+<div class="date">2026</div>
+<div>
+<h3>기업 규모별 AWS 보안 아키텍처</h3>
+<p class="org">Baby Beavers 1기 (비버댐 클라우드 보안 주니어 양성), 팀 뭉살흩죽</p>
+<p>AWS 침해사고 사례를 바탕으로 소규모부터 대규모까지 기업 성장 단계별 보안 아키텍처를 설계하고 Terraform으로 배포했습니다. Organizations, Control Tower, IAM Identity Center, Security Lake, Splunk로 멀티리전을 구성했습니다.</p>
+<p class="stack">AWS, Terraform, Splunk</p>
+<p class="more"><a href="reports/baby-beavers-report.pdf">최종 발표 자료</a><a href="https://unitelivedispersedie.github.io/secure-cloud-architecture-docs/">문서</a><a href="https://www.boannews.com/news/articleView.html?idxno=143802">보안뉴스</a></p>
+</div>
+</div>
+
+<div class="item">
+<div class="date">2026</div>
+<div>
+<h3>CluesUp</h3>
+<p class="org">2026 네이버 프라이버시 챌린지 최우수상, 팀 밥아저씨</p>
+<p>SNS 게시글 속 단서가 모여 개인이 다시 식별될 위험을 탐지하는 시스템입니다.</p>
+<p class="stack">KLUE-BERT, KcELECTRA</p>
+<p class="more"><a href="https://www.navercorp.com/media/pressReleasesDetail?seq=10034597">네이버 보도자료</a></p>
+</div>
+</div>
+
+<div class="item">
+<div class="date">2025</div>
+<div>
+<h3>PE 구조 기반 악성코드 탐지 모델</h3>
+<p class="org">KISIA AI 보안 기술개발 과정 악성코드반, 한국정보보호산업협회장상 우수상</p>
+<p>PE 헤더, Import 테이블, 섹션 정보 등에서 특징 39개를 골라 여러 모델을 앙상블했고, ROC-AUC 0.99를 기록했습니다.</p>
+<p class="stack">Python, 머신러닝 앙상블</p>
+<p class="more"><a href="https://github.com/AISecurityForMalware-FitBool/Multi-Model-Integration">GitHub</a><a href="reports/fit-bool-report.pdf">팀 보고서</a></p>
 </div>
 </div>
 </section>
 
-<section class="sec" id="training">
-<h2>교육<small>Training</small></h2>
-<div class="rows">
-<div class="row"><span class="when num">2026</span><div class="what"><b>BoB 15기 AI 기업보안 트랙</b><p>차세대 보안 리더 양성 과정. 수행 프로젝트: SADE (PM)</p></div><span class="who">KISA</span></div>
-<div class="row"><span class="when num">2026.01 - 06</span><div class="what"><b>Computer System Lab 학부연구생</b><p>운영체제와 Linux 커널 연구. 수행 프로젝트: 커널 분석과 STEP 파서</p></div><span class="who">중앙대학교</span></div>
-<div class="row"><span class="when num">2026</span><div class="what"><b>Baby Beavers 1기</b><p>클라우드 보안 주니어 양성 과정. 수행 프로젝트: 기업 규모별 AWS 보안 아키텍처</p></div><span class="who">비버댐</span></div>
-<div class="row"><span class="when num">2025</span><div class="what"><b>AI 보안 기술개발 과정 (악성코드반)</b><p>수행 프로젝트: PE 구조 기반 악성코드 탐지 모델</p></div><span class="who">KISIA</span></div>
+<section>
+<h2>논문</h2>
+<div class="item">
+<div class="date">2026</div>
+<div>
+<h3>마이크로서비스 환경에서 제3자 개인정보 제공 정책의 런타임 검증 아키텍처 제안</h3>
+<p class="org">CISC-W 2026, 제1저자, 포스터 발표</p>
+</div>
+</div>
+<div class="item">
+<div class="date">2026</div>
+<div>
+<h3>Kubernetes 환경의 개인정보 처리 흐름 가시화를 위한 OpenTelemetry 기반 프레임워크</h3>
+<p class="org">한국정보처리학회 ACK 2026 학부생 논문, 제1저자</p>
+<p>분산 추적과 프록시의 HTTP 본문 분석을 결합해 실제 개인정보 흐름을 관측하고, ISMS-P 흐름표와 비교해 누락, 상이, 미관측 흐름을 찾는 구조를 제안했습니다.</p>
+</div>
 </div>
 </section>
 
-<div class="two" style="margin-top:clamp(36px,4vw,56px)">
-<section class="sec" style="grid-template-columns:1fr" id="awards">
-<h2>수상<small>Awards</small></h2>
-<div class="rows">
-<div class="row" style="grid-template-columns:90px minmax(0,1fr)"><span class="when num">2026.11</span><div class="what"><b>제8회 「TS 보안 허점을 찾아라!」 장려상</b><p>한국교통안전공단, 팀 SADE</p></div></div>
-<div class="row" style="grid-template-columns:90px minmax(0,1fr)"><span class="when num">2026.08</span><div class="what"><b>2026 네이버 프라이버시 챌린지 최우수상</b><p>네이버, 팀 밥아저씨</p></div></div>
-<div class="row" style="grid-template-columns:90px minmax(0,1fr)"><span class="when num">2025.12</span><div class="what"><b>한국정보보호산업협회장상 우수상</b><p>한국정보보호산업협회, AI 보안 기술개발 악성코드반</p></div></div>
+<section>
+<h2>학력</h2>
+<div class="item">
+<div class="date">5학기 수료</div>
+<div>
+<h3>중앙대학교</h3>
+<p class="org">산업보안학과, 소프트웨어학과 복수전공. 휴학 중. 평점 4.34 / 4.5</p>
+<p>주요 과목: 사이버보안, 사이버 침해 사고 대응, 운영체제 보안, 산업보안조사와 포렌식, 개인정보 활용과 보호, 보안 데이터 분석, 운영체제, 컴퓨터구조, 자료구조, 인공지능</p>
 </div>
-</section>
-<section class="sec" style="grid-template-columns:1fr" id="certs">
-<h2>자격증<small>Certificates</small></h2>
-<div class="rows">
-<div class="row" style="grid-template-columns:90px minmax(0,1fr)"><span class="when num">2025.05</span><div class="what"><b>산업보안관리사</b><p>한국산업기술보호협회</p></div></div>
-<div class="row" style="grid-template-columns:90px minmax(0,1fr)"><span class="when num">2024.03</span><div class="what"><b>데이터분석 준전문가 (ADsP)</b><p>한국데이터산업진흥원</p></div></div>
-</div>
-</section>
-</div>
-
-<section class="sec" id="activities" style="margin-top:clamp(36px,4vw,56px)">
-<h2>활동과 기여<small>Activities</small></h2>
-<div class="rows">
-<div class="row"><span class="when num">2026</span><div class="what"><b>「기업 API 보안 관리 안내서(안)」 팀 작성, KISA 건의</b><p>NIST SP 800-228 의견 제출</p></div><span class="who"></span></div>
-<div class="row"><span class="when num">CTF</span><div class="what"><b>MSG CTF(대학 동아리 연합 CTF) 문제 출제</b><p>리버싱, MISC 분야</p></div><span class="who"></span></div>
-<div class="row"><span class="when num">군 복무</span><div class="what"><b>네트워크 운용정비병</b><p>VoIP 장애 복구, 선로 설계, 광케이블 복구</p></div><span class="who"></span></div>
 </div>
 </section>
 
-<section class="sec" id="skills" style="margin-top:clamp(36px,4vw,56px)">
-<h2>기술<small>Skills</small></h2>
-<div class="skills">
-<div><h4>Security</h4><p>API 보안(OWASP API Security Top 10), 개인정보보호(ISMS-P)</p></div>
-<div><h4>Cloud, Infra</h4><p>AWS, Terraform, Docker, Kubernetes, Envoy, OpenTelemetry, Linux</p></div>
-<div><h4>Data, Log</h4><p>Splunk, Vector, ClickHouse, PostgreSQL</p></div>
-<div><h4>Dev</h4><p>Python, FastAPI, React, C++</p></div>
-</div>
+<section class="simple">
+<h2>교육</h2>
+<div class="item"><div class="date">2026</div><div><h3>BoB 15기 AI 기업보안 트랙</h3><p class="org">KISA</p></div></div>
+<div class="item"><div class="date">2026</div><div><h3>Baby Beavers 1기</h3><p class="org">비버댐</p></div></div>
+<div class="item"><div class="date">2025</div><div><h3>AI 보안 기술개발 과정 (악성코드반)</h3><p class="org">한국정보보호산업협회</p></div></div>
 </section>
 
-</div>
+<section class="simple">
+<h2>수상</h2>
+<div class="item"><div class="date">2026.11</div><div><h3>제8회 「TS 보안 허점을 찾아라!」 장려상</h3><p class="org">한국교통안전공단</p></div></div>
+<div class="item"><div class="date">2026.08</div><div><h3>2026 네이버 프라이버시 챌린지 최우수상</h3><p class="org">네이버</p></div></div>
+<div class="item"><div class="date">2025.12</div><div><h3>한국정보보호산업협회장상 우수상</h3><p class="org">한국정보보호산업협회</p></div></div>
+</section>
+
+<section class="simple">
+<h2>자격증</h2>
+<div class="item"><div class="date">2025.05</div><div><h3>산업보안관리사</h3><p class="org">한국산업기술보호협회</p></div></div>
+<div class="item"><div class="date">2024.03</div><div><h3>데이터분석 준전문가 (ADsP)</h3><p class="org">한국데이터산업진흥원</p></div></div>
+</section>
+
+<section class="simple">
+<h2>그 밖의 활동</h2>
+<div class="item"><div class="date">2026</div><div><h3>「기업 API 보안 관리 안내서(안)」 팀 작성, KISA 건의</h3><p class="org">NIST SP 800-228 의견 제출</p></div></div>
+<div class="item"><div class="date">CTF</div><div><h3>MSG CTF 문제 출제</h3><p class="org">대학 동아리 연합 CTF, 리버싱과 MISC</p></div></div>
+<div class="item"><div class="date">군 복무</div><div><h3>네트워크 운용정비병</h3><p class="org">VoIP 장애 복구, 선로 설계, 광케이블 복구</p></div></div>
+</section>
+
+<section>
+<h2>기술</h2>
+<dl class="skills">
+<dt>보안</dt><dd>개인정보보호(ISMS-P), 웹, API 보안, 악성코드 분석</dd>
+<dt>클라우드, 인프라</dt><dd>AWS, Terraform, Docker, Kubernetes, Envoy, OpenTelemetry, Linux</dd>
+<dt>데이터, 로그</dt><dd>Splunk, Vector, ClickHouse, PostgreSQL</dd>
+<dt>개발</dt><dd>Python, FastAPI, React, C++</dd>
+</dl>
+</section>
+
+<footer>김민수, alstnuu2@naver.com</footer>
 </main>
-<footer class="band" style="padding-top:0"><div class="wrap" style="border-top:1px solid var(--hair);padding-top:14px">김민수 | alstnuu2@naver.com</div></footer>
-
-
 </body>
 </html>

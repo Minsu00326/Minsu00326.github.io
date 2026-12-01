@@ -13,7 +13,6 @@
 <style>
 /* VOICE work: a résumé a security team lead scans in two minutes
    IDEA Swiss timetable: years hang in a wide left column, strict left edge, thick top rules
-   PICTURE a security stack: five layers from system to threat detection, each with the projects done there
    COLOUR white ground, black ink, signal red for what matters, one grey; night #0e0e0e
    TYPE Archivo wide 800 for numerals and names + Noto Sans KR for Korean text
    LAYOUT laptop: name and facts left, picture right, then labelled bands; phone: stacked */
@@ -27,7 +26,7 @@ a:hover{color:var(--red)}
 .band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
 .num{font-family:"Archivo",sans-serif;font-stretch:112%;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:stretch}
+.hero{display:block}
 h1{font:800 clamp(40px,6vw,64px)/1.05 "Noto Sans KR",sans-serif;letter-spacing:-.03em;margin:0}
 .role{font-size:clamp(18px,2vw,22px);font-weight:500;margin:14px 0 0;max-width:30em}
 .role b{color:var(--red);font-weight:700}
@@ -37,14 +36,6 @@ h1{font:800 clamp(40px,6vw,64px)/1.05 "Noto Sans KR",sans-serif;letter-spacing:-
 .facts div{padding:12px 12px 0 0}
 .facts .num{font-size:clamp(26px,3.2vw,38px);line-height:1;display:block}
 .facts span{font-size:13px;color:var(--mute)}
-.stack-fig{display:flex;flex-direction:column;gap:6px;justify-content:center}
-.lay{display:grid;grid-template-columns:130px minmax(0,1fr) auto;gap:14px;align-items:center;padding:16px 18px;background:var(--soft);border-left:4px solid var(--line)}
-.lay b{font-size:15px}
-.lay span{font-size:14.5px}
-.lay i{font:500 12.5px "Archivo",sans-serif;font-style:normal;color:var(--mute);white-space:nowrap}
-@media(max-width:600px){.lay{grid-template-columns:1fr;gap:2px}.lay i{white-space:normal}}
-.fig{position:relative;min-height:340px;background:var(--soft)}
-.fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .sec{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(16px,3vw,40px);border-top:3px solid var(--line);padding-top:18px}
 .sec+.sec{margin-top:clamp(36px,4vw,56px)}
 .two>.sec{margin-top:0!important}
@@ -83,7 +74,7 @@ details li+li{margin-top:6px}
 .note{font-size:13px;color:var(--mute);margin:10px 0 0}
 footer{color:var(--mute);font-size:13px}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card:nth-child(3){border-top:0}.subj,.skills{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.fig{min-height:260px}.sec{grid-template-columns:1fr}.two{grid-template-columns:1fr;gap:28px}}
+@media(max-width:760px){.sec{grid-template-columns:1fr}.two{grid-template-columns:1fr;gap:28px}}
 @media(max-width:600px){.cards{grid-template-columns:1fr}.card:nth-child(2){border-top:0}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:1fr;gap:2px}.row .who{text-align:left}.subj,.skills{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 .who-am{display:flex;gap:20px;align-items:center}
@@ -108,15 +99,10 @@ footer{color:var(--mute);font-size:13px}
 <div><span class="num">4.34</span><span>평점 / 4.5</span></div>
 <div><span class="num">2</span><span>논문, 제1저자</span></div>
 <div><span class="num">3</span><span>수상, 최우수상 포함</span></div>
-<div><span class="num">6</span><span>프로젝트, 5개 분야</span></div>
+<div><span class="num">6</span><span>프로젝트</span></div>
 </div>
 </div>
-<div class="stack-fig" role="img" aria-label="시스템, 클라우드 인프라, 서비스, 데이터와 개인정보, 위협 탐지 다섯 층에 걸친 프로젝트">
-<div class="lay"><b>위협 탐지</b><span>PE 구조 기반 악성코드 탐지 모델</span><i>AI, ML</i></div>
-<div class="lay"><b>데이터, 개인정보</b><span>개인정보 흐름 연구 (논문 2편), CluesUp 재식별 위험 탐지</span><i>ISMS-P, NLP</i></div>
-<div class="lay"><b>서비스, API</b><span>SADE: API 식별과 흐름 추적 도구, 기업 PoC</span><i>Python, React</i></div>
-<div class="lay"><b>클라우드 인프라</b><span>기업 규모별 AWS 보안 아키텍처</span><i>AWS, Terraform</i></div>
-<div class="lay"><b>시스템</b><span>Linux 커널 메모리 분석, 컨테이너 격리 실습</span><i>Kernel, cgroup</i></div>
+
 </div>
 </div>
 </header>

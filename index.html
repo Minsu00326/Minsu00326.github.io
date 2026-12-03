@@ -50,6 +50,14 @@ aside section+section{margin-top:30px}
 .l details li{display:list-item;padding:0;font-size:13px;gap:0}
 .l li i{font-style:normal;color:var(--faint);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .l li small{display:block;color:var(--faint);font-size:12.5px;text-wrap:pretty}
+.yl{display:grid;grid-template-columns:40px minmax(0,1fr);gap:6px 12px;font-size:14px}
+.yl .y{color:var(--faint);font-size:13px;font-variant-numeric:tabular-nums;padding-top:1px}
+.yl ul{list-style:none;margin:0;padding:0}
+.yl li{padding:0 0 6px;font-weight:500;text-wrap:balance}
+.yl li small{display:block;font-weight:400;color:var(--faint);font-size:12.5px}
+.yl details{font-weight:400}
+.yl details li{font-weight:400;font-size:13px;padding:0;list-style:disc}
+.yl details ul{padding-left:16px}
 .sk{font-size:14px;margin:0}
 .sk dt{color:var(--faint);font-size:12.5px;margin-top:8px}
 .sk dt:first-child{margin-top:0}
@@ -154,48 +162,45 @@ aside section+section{margin-top:30px}
 <aside>
 <section>
 <h2>학력</h2>
-<ul class="l">
-<li><span><b>중앙대학교</b><small>산업보안학과, 소프트웨어학과 복수전공<br>5학기 수료, 현재 휴학 중<br>학점 4.34 / 4.5</small></span><i>2022.03 -</i></li>
-</ul>
+<div class="yl">
+<div class="y">2022</div><ul><li>중앙대학교<small>산업보안학과, 소프트웨어학과 복수전공<br>5학기 수료, 현재 휴학 중, 학점 4.34 / 4.5</small></li></ul>
+</div>
 </section>
 
 <section>
 <h2>경력</h2>
-<ul class="l">
-<li><span><b>중앙대학교 Computer&nbsp;System&nbsp;Lab</b><small>학부연구생, 운영체제와 Linux 커널 연구</small>
-<details><summary>자세히</summary><ul>
+<div class="yl">
+<div class="y">2026</div><ul><li>중앙대학교 Computer&nbsp;System&nbsp;Lab<small>학부연구생, 운영체제와 Linux 커널 연구, 2026.01 - 06</small><details><summary>자세히</summary><ul>
 <li>커널 메모리 관리 분석: 페이지와 구역, 버디 시스템, 슬랩 할당자, per-CPU 할당</li>
 <li>chroot, pivot_root, 네임스페이스, 오버레이 파일시스템, cgroup으로 컨테이너 직접 구현</li>
 <li>운영체제 핵심 주제를 정리해 세미나 진행</li>
 <li>STEP 파일 파서 개발(OpenCascade)</li>
-</ul></details></span><i>2026.01 - 06</i></li>
-</ul>
+</ul></details></li></ul>
+</div>
 </section>
 
 <section>
 <h2>교육</h2>
-<ul class="l">
-<li><b>Best of the Best(BoB) 15기 AI기업보안트랙</b><i>2026</i></li>
-<li><b>Baby Beavers 1기</b><i>2026.03 - 05</i></li>
-<li><b>KISIA AI 보안 기술개발 (악성코드반)</b><i>2025.06 - 10</i></li>
-</ul>
+<div class="yl">
+<div class="y">2026</div><ul><li>Best of the Best(BoB) 15기 AI기업보안트랙</li><li>Baby Beavers 1기</li></ul>
+<div class="y">2025</div><ul><li>KISIA AI 보안 기술개발 과정 (악성코드반)</li></ul>
+</div>
 </section>
 
 <section>
 <h2>수상</h2>
-<ul class="l">
-<li><b>TS 보안 허점을 찾아라! 장려상</b><i>2026.11</i></li>
-<li><b>네이버 프라이버시 챌린지 최우수상</b><i>2026.08</i></li>
-<li><b>한국정보보호산업협회장상 우수상</b><i>2025.12</i></li>
-</ul>
+<div class="yl">
+<div class="y">2026</div><ul><li>TS 보안 허점을 찾아라! 장려상</li><li>네이버 프라이버시 챌린지 최우수상</li></ul>
+<div class="y">2025</div><ul><li>한국정보보호산업협회장상 우수상</li></ul>
+</div>
 </section>
 
 <section>
 <h2>자격증</h2>
-<ul class="l">
-<li><b>산업보안관리사</b><i>2025.05</i></li>
-<li><b>ADsP</b><i>2024.03</i></li>
-</ul>
+<div class="yl">
+<div class="y">2025</div><ul><li>산업보안관리사</li></ul>
+<div class="y">2024</div><ul><li>ADsP</li></ul>
+</div>
 </section>
 
 <section>
@@ -209,10 +214,10 @@ aside section+section{margin-top:30px}
 
 <section>
 <h2>활동</h2>
-<ul class="l">
-<li><b>보안 동아리 시큐리어스</b><i>2025.03 - 10</i></li>
-<li><span><b>군 복무</b><small>네트워크 운용정비병</small></span><i>2023.03 - 2024.09</i></li>
-</ul>
+<div class="yl">
+<div class="y">2025</div><ul><li>보안 동아리 시큐리어스</li></ul>
+<div class="y">2023</div><ul><li>군 복무 <small>네트워크 운용정비병, ~2024.09</small></li></ul>
+</div>
 </section>
 </aside>
 </div>

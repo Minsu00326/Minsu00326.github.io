@@ -75,36 +75,36 @@ aside section+section{margin-top:30px}
 <h2>프로젝트</h2>
 
 <div class="p"><div class="d">2026.09 -</div><div>
-<h3>SADE<span>BoB 15기, 팀 5명</span></h3>
-<p class="role">역할: PM, 결과 통합(매핑) 로직과 흐름 화면 설계, 기업 PoC 운영</p>
-<p>코드, 명세, 로그를 비교해 관리 대장에 없는 API와 서비스, DB까지의 흐름을 찾는 도구. 오픈소스 공개</p>
+<h3>SADE<span>BoB 15기, 팀 5명, PM</span></h3>
 <div class="meta">Python, FastAPI, ClickHouse, React<a href="https://github.com/BoB-15th-SADE/sade-api">GitHub</a></div>
 <details><summary>자세히</summary><ul>
+<li>역할: PM, 결과 통합(매핑) 로직과 흐름 화면 설계, 기업 PoC 운영</li>
 <li>소스코드, OpenAPI 명세, 접근 로그를 각각 API 목록(메서드와 경로)으로 정규화한 뒤 맞대어, 명세에 없는 API, 호출되지 않는 API, 외부에서 호출되는 API로 분류</li>
 <li>코드 분석: tree-sitter로 Spring Boot, Node.js(Express, NestJS, Fastify)의 라우트와 서비스, DB 접근을 추출해 API에서 서비스, DB 테이블까지 이어지는 흐름을 구성</li>
 <li>로그 수집: CSV, syslog, Kafka를 Vector로 받아 ClickHouse에 적재하고, 요청 값은 저장하지 않고 형태만 남김</li>
-<li>외부 노출, 인증 선언 여부, 개인정보 필드를 기준으로 우선순위(P1~P5)를 매겨 먼저 점검할 API 제시</li>
+<li>외부 노출, 인증 선언 여부, 개인정보 필드를 기준으로 우선순위를 매겨 먼저 점검할 API 제시</li>
+<li>오픈소스(MIT) 공개, 두 기업과 PoC 진행</li>
 </ul></details>
 </div></div>
 
 <div class="p"><div class="d">2026.01 - 06</div><div>
 <h3>운영체제, Linux 커널 연구<span>CSLab 학부연구생</span></h3>
-<p class="role">역할: 개인 연구, 스터디 자료 작성과 세미나</p>
-<p>커널 메모리 관리 코드 분석, 네임스페이스와 cgroup으로 컨테이너 직접 구현, STEP 파일 파서 개발</p>
 <div class="meta">Linux Kernel, Python, OpenCascade</div>
 <details><summary>자세히</summary><ul>
+<li>역할: 개인 연구, 스터디 자료 작성과 세미나</li>
 <li>페이지와 구역, 버디 시스템, 슬랩 할당자, per-CPU 할당 분석</li>
-<li>chroot, pivot_root, 오버레이 파일시스템으로 격리 원리 실습</li>
+<li>chroot, pivot_root, 네임스페이스, 오버레이 파일시스템, cgroup으로 컨테이너 격리 원리 실습</li>
 <li>운영체제 핵심 주제를 교과서 형태로 정리해 세미나 자료로 공유</li>
+<li>STEP 파일 파서 개발(OpenCascade)</li>
 </ul></details>
 </div></div>
 
 <div class="p"><div class="d">2026.03 - 05</div><div>
 <h3>기업 규모별 AWS 보안 아키텍처<span>Baby Beavers 1기, 팀 4명</span></h3>
-<p class="role">역할: 팀원, 사례 분석부터 설계, Terraform 구현, 문서화까지 전 과정 참여</p>
-<p>침해사고 사례를 바탕으로 1인 기업부터 대규모까지 성장 단계별 보안 아키텍처를 설계하고 Terraform으로 배포</p>
 <div class="meta">AWS, Terraform, Security Lake, Splunk<a href="reports/baby-beavers-final.pdf">최종 발표 자료</a><a href="https://unitelivedispersedie.github.io/secure-cloud-architecture-docs/">문서</a><a href="https://www.boannews.com/news/articleView.html?idxno=143802">기사</a></div>
 <details><summary>자세히</summary><ul>
+<li>역할: 팀원, 사례 분석부터 설계, Terraform 구현, 문서화까지 전 과정 참여</li>
+<li>침해사고 사례를 바탕으로 1인 기업부터 대규모까지 성장 단계별 보안 아키텍처를 설계하고 Terraform으로 배포</li>
 <li>팀으로 AWS 침해사고와 기업 인프라 사례 50건을 분석해 문서화</li>
 <li>중규모부터 계정 분리(Organizations, SCP), 권한 관리(IAM Identity Center), 오설정 탐지(Config, Access Analyzer)를 적용</li>
 <li>바이브 코딩, 소규모, 중규모 전체와 중대규모 OU, 로깅 모듈을 Terraform으로 구현</li>
@@ -112,11 +112,11 @@ aside section+section{margin-top:30px}
 </div></div>
 
 <div class="p"><div class="d">2026.08</div><div>
-<h3>CluesUp<span>네이버 프라이버시 챌린지 최우수상, 아이디어 공모전</span></h3>
-<p class="role">역할: 아이디어 제시, 탐지 파이프라인 설계</p>
-<p>여러 SNS 게시글에 흩어진 단서가 모여 작성자가 다시 식별될 위험을 알려 주는 서비스 기획</p>
+<h3>CluesUp<span>네이버 프라이버시 챌린지 최우수상</span></h3>
 <div class="meta">기획, 파이프라인 설계<a href="https://www.navercorp.com/media/pressReleasesDetail?seq=10034597">보도자료</a></div>
 <details><summary>자세히</summary><ul>
+<li>역할: 아이디어 제시, 탐지 파이프라인 설계 (아이디어 공모전, 구현하지 않음)</li>
+<li>여러 SNS 게시글에 흩어진 단서가 모여 작성자가 다시 식별될 위험을 알려 주는 서비스 기획</li>
 <li>규칙(정규식, 사전)과 KLUE-BERT 개체명 인식을 병렬로 돌려 단서를 추출하고 6개 범주로 정규화하는 구조 설계</li>
 <li>게시글끼리 모두 비교하지 않고 단서별 역색인을 만들어, 새 글이 올라올 때 해당 단서의 게시글만 조회해 조합 위험을 판단하도록 설계</li>
 <li>LLM은 위험을 판단하지 않고, 위험 이유 설명과 일반화된 표현 제안에만 쓰도록 역할을 나눔</li>
@@ -124,20 +124,23 @@ aside section+section{margin-top:30px}
 </div></div>
 
 <div class="p"><div class="d">2025.06 - 10</div><div>
-<h3>PE 구조, 이미지, OPCODE 융합 악성코드 탐지<span>KISIA 교육, 협회장상, 특허 출원</span></h3>
-<p class="role">역할: 앙상블 모델 중 PE 구조 기반 모델 담당</p>
-<p>PE 구조, 이미지, OPCODE 세 모델을 앙상블해 ROC-AUC 0.99. PE 헤더, Import 테이블, 섹션 정보에서 특징 39개를 골라 PE 모델 구성</p>
+<h3>PE 구조, 이미지, OPCODE 융합 악성코드 탐지<span>KISIA, 협회장상, 특허 출원</span></h3>
 <div class="meta">Python, 머신러닝<a href="https://github.com/AISecurityForMalware-FitBool/Multi-Model-Integration">GitHub</a><a href="reports/fit-bool-report.pdf">보고서</a></div>
+<details><summary>자세히</summary><ul>
+<li>역할: 앙상블 모델 중 PE 구조 기반 모델 담당</li>
+<li>PE 구조, 이미지, OPCODE 세 모델을 앙상블해 ROC-AUC 0.99</li>
+<li>PE 헤더, Import 테이블, 섹션 정보에서 특징을 골라 PE 모델 구성</li>
+<li>특허 출원 10-2026-0000263 (2026.01, 공동 출원인 및 발명자 5인, 심사 중)</li>
+</ul></details>
 </div></div>
 
 <div class="p"><div class="d">2025.08 - 11</div><div>
 <h3>MSG CTF 문제 출제<span>보안 동아리 시큐리어스</span></h3>
-<p class="role">역할: 리버싱 문제의 핵심 로직과 난독화 담당</p>
-<p>대학 동아리 연합 CTF(2025.11)에 리버싱, MISC 문제를 직접 만들어 출제하고 다른 문제를 검수</p>
 <div class="meta">C, OLLVM, Reversing<a href="https://github.com/Minsu00326/REV-securious">GitHub</a></div>
 <details><summary>자세히</summary><ul>
-<li>로직: 틱택토 게임에 숨은 관리자 모드와 정답 수순, 롤링 해시 검증을 넣어 이를 통과해야 플래그가 나오도록 구성</li>
-<li>난독화: OLLVM으로 제어 흐름 평탄화, 불투명 술어를 적용하고 문자열과 상수를 XOR, Shift로 숨기고 함수명 난독화, 심볼 제거</li>
+<li>역할: 리버싱 문제의 핵심 로직과 난독화 담당</li>
+<li>대학 동아리 연합 CTF(2025.11)에 리버싱, MISC 문제를 직접 만들어 출제하고 다른 문제를 검수</li>
+<li>난독화: OLLVM으로 제어 흐름 평탄화, 불투명 술어 적용, 문자열과 상수 숨김, 심볼 제거</li>
 </ul></details>
 </div></div>
 </section>
@@ -146,7 +149,7 @@ aside section+section{margin-top:30px}
 <h2>논문, 특허</h2>
 <div class="p"><div class="d">2026.01</div><div>
 <h3>PE구조 분석, 이미지 분석 및 코드 행위 분석을 융합한 인공지능 기반 악성코드 탐지 시스템 및 방법</h3>
-<div class="meta">특허 출원 10-2026-0000263, 공동 출원, 심사 중</div>
+<div class="meta">특허 출원 10-2026-0000263, 공동 출원인 및 발명자, 심사 중</div>
 </div></div>
 <div class="p"><div class="d">2026</div><div>
 <h3>Kubernetes 환경의 개인정보 처리 흐름 가시화를 위한 OpenTelemetry 기반 프레임워크</h3>
